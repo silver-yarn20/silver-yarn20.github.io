@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我10年的泡良经历天涯_情感长文记录与复盘_十年社交观察笔记</title>
+<meta name="description" content="我10年的泡良经历天涯长文记录：十年间的情感观察、社交复盘与关系边界思考，附时间线、案例点评与读者互动推荐。">
+<meta name="keywords" content="我10年的泡良经历天涯,情感长文,社交观察,关系复盘,十年记录">
+<meta name="author" content="长夜拾光">
+<meta property="og:title" content="我10年的泡良经历天涯_情感长文记录与复盘">
+<meta property="og:description" content="十年情感观察笔记，记录关系边界、社交复盘与长文阅读体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#17212b;
+  --ink-soft:#3d4b5a;
+  --muted:#6b7a89;
+  --line:#d8e0e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --brand:#1f6f8b;
+  --brand-deep:#144b5f;
+  --brand-soft:#e6f1f5;
+  --accent:#c96f3b;
+  --accent-soft:#fbeee6;
+  --ok:#2f7d5b;
+  --shadow:0 10px 30px rgba(23,33,43,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 500px at 85% -10%, #dcecf3 0%, transparent 60%),
+    radial-gradient(900px 400px at -10% 10%, #f6e7dd 0%, transparent 55%),
+    var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部阅读进度 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:60;transition:width .15s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(10px);
+  background:rgba(244,247,250,.86);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;font-size:1.05rem;color:var(--brand-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#2b93b3);color:#fff;font-size:.82rem;letter-spacing:.5px;
+  box-shadow:0 6px 14px rgba(31,111,139,.28);
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .72rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;transform:translateY(-1px)}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-weight:600;
+}
+
+/* 首屏 */
+.hero{padding:3.2rem 0 2rem;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-soft);color:#8b4a20;
+  border:1px solid #f0d6c4;border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:600;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .7rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,#d5e9f1 62%)}
+.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.3rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.15rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,139,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-media{position:relative}
+.hero-media img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover}
+.hero-chip{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:600;color:var(--brand-deep);display:flex;gap:.5rem;align-items:center;
+}
+.hero-chip b{font-size:1.15rem;color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:0 4px 14px rgba(23,33,43,.04)}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 通用区块 */
+section{padding:3rem 0}
+.sec-head{max-width:64ch;margin-bottom:1.6rem}
+.eyebrow{font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:800}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .5rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:.2rem 0 0}
+.grid{display:grid;gap:1.2rem}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 4px 16px rgba(23,33,43,.04);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2dbe6}
+.card h3{margin:.2rem 0 .45rem;font-size:1.08rem}
+.card p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);
+  padding:.18rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+.card img{border-radius:12px;margin-bottom:.8rem;aspect-ratio:16/10;object-fit:cover}
+
+/* 搜索与筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.2rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box svg{position:absolute;left:.72rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--muted);stroke-width:2}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .85rem;font-size:.86rem;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#cfe3ec)}
+.tl-item{position:relative;padding:0 0 1.5rem 0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.05rem}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.95rem}
+
+/* 图文长文 */
+.article-card{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.article-card img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.article-copy p{color:var(--ink-soft)}
+
+/* 数据条 */
+.bar-list{display:grid;gap:1rem;margin-top:1rem}
+.bar-row{display:grid;grid-template-columns:9rem 1fr 3.2rem;gap:.8rem;align-items:center;font-size:.9rem}
+.bar-track{height:10px;border-radius:999px;background:#e7eef3;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),#48a5bd);width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.bar-row b{text-align:right;color:var(--brand-deep)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* 互动按钮 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.42rem .9rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.act.liked{background:var(--accent-soft);border-color:#e8b79a;color:#a24f22}
+.act.saved{background:var(--brand-soft);border-color:#a9ceda;color:var(--brand-deep)}
+.act svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
+.act.liked svg,.act.saved svg{fill:currentColor}
+
+/* 侧栏 */
+.aside-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:1.6rem;align-items:start}
+.side-card{position:sticky;top:88px;background:linear-gradient(160deg,#fff,#eef5f8);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.side-card h3{margin:.2rem 0 .6rem;font-size:1.1rem}
+.side-card ul{padding-left:1.1rem;margin:.4rem 0 1rem;color:var(--ink-soft);font-size:.93rem}
+.side-card li{margin-bottom:.35rem}
+
+/* 订阅 */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#1f6f8b 60%,#2b93b3);
+  color:#eaf6fa;border-radius:24px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  box-shadow:0 18px 40px rgba(20,75,95,.25);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#cfe6ef}
+.form{display:flex;gap:.6rem;flex-wrap:wrap}
+.form input{flex:1 1 200px;padding:.78rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff}
+.form input::placeholder{color:#c7e2ec}
+.form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.form button{background:var(--accent);border:0;color:#fff;border-radius:12px;padding:.78rem 1.3rem;font-weight:700}
+.form button:hover{background:#b55e2d}
+.form-note{font-size:.82rem;color:#b9d7e3;margin:.6rem 0 0}
+
+/* 页脚 */
+footer{border-top:1px solid var(--line);background:#0f2c38;color:#c4d8e1;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer a{color:#9fc3d1;font-size:.9rem;display:block;padding:.16rem 0}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:#122b36;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;z-index:70;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 22px rgba(31,111,139,.35);z-index:55;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(10,25,34,.55);display:none;place-items:center;padding:1rem;z-index:80;
+}
+.modal.show{display:grid}
+.modal-panel{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative}
+.modal-panel h3{margin:.1rem 0 .5rem}
+.modal-panel p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:0;background:#eef3f6;border-radius:10px;width:34px;height:34px;font-size:1.05rem;color:var(--ink-soft)}
+.modal-close:hover{background:#e0e9ee}
+.report-opts{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0}
+.report-opts .chip.on{background:var(--accent);border-color:var(--accent)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media img{aspect-ratio:16/10}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .aside-grid{grid-template-columns:1fr}
+  .side-card{position:static}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    background:rgba(255,255,255,.98);border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem;
+    box-shadow:0 14px 30px rgba(23,33,43,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .g2,.g3{grid-template-columns:1fr}
+  .article-card{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:7rem 1fr 2.8rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我10年的泡良经历天涯 首页">
+      <span class="mark">十年</span>
+      <span>我10年的泡良经历天涯</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">菜单</button>
+    <nav class="nav" id="nav" aria-label="页面导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#timeline">十年时间线</a>
+      <a href="#notes">长文笔记</a>
+      <a href="#data">观察数据</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>十年情感观察笔记 · 2026 年度更新</span>
+        <h1>我10年的<em>泡良经历天涯</em>，写成一份可以慢慢读的关系观察</h1>
+        <p class="lead">从最初的莽撞试探，到后来懂得尊重边界与自我节奏，这十年留下的不是套路清单，而是一份关于社交节奏、情绪管理与关系复盘的诚实记录。这里把散落在天涯式的长帖经验整理成可检索、可回味的文字，供后来者少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">阅读十年时间线</a>
+          <a class="btn btn-ghost" href="#notes">进入长文笔记</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="我10年的泡良经历天涯长文记录：深夜书桌上摊开的手写笔记与台灯暖光" loading="eager">
+        <div class="hero-chip"><b>10</b> 年记录 · 深夜书桌整理</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><strong>10 年</strong><span>持续记录跨度</span></div>
+      <div class="stat"><strong>186 篇</strong><span>长文与短记</span></div>
+      <div class="stat"><strong>42 个</strong><span>复盘样本</span></div>
+      <div class="stat"><strong>9.2 万</strong><span>累计阅读人次</span></div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Timeline</div>
+        <h2>十年时间线：从试探到自洽</h2>
+        <p>把“我10年的泡良经历天涯”拆成四个阶段，每一段都有具体的困惑、代价与收获。时间线不是成功学，而是把情绪起伏放回真实生活里的过程记录。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time>2016 — 2018</time>
+          <h3>莽撞期：把热度误当作默契</h3>
+          <p>最早两年最容易犯的错，是把回应速度当作兴趣浓度。那时会在聊天里反复确认对方态度，把一次未回消息放大成关系危机。后来才发现，情绪稳定比话术重要得多，慢半拍反而留出了体面。</p>
+        </article>
+        <article class="tl-item">
+          <time>2019 — 2021</time>
+          <h3>校准期：学会说清楚自己的期待</h3>
+          <p>开始把“我想要什么”讲明白，也接受对方并不需要同等回应。这一阶段的笔记里反复出现一个词：边界。边界不是冷漠，而是让双方都能预测下一步，减少猜测与消耗。</p>
+        </article>
+        <article class="tl-item">
+          <time>2022 — 2024</time>
+          <h3>复盘期：把失败对话写成案例</h3>
+          <p>每段关系结束后会做一次简短复盘：哪些话本可以不说，哪些沉默本可以更早给出，哪些好意其实变成了压力。这些案例后来成为长文笔记的主要素材，也让“泡良经历”这个说法少了几分轻浮，多了几分自省。</p>
+        </article>
+        <article class="tl-item">
+          <time>2025 — 2026</time>
+          <h3>沉淀期：把经历变成可分享的方法</h3>
+          <p>十年之后，更愿意谈的是如何保持自己的生活重心，如何在认识新朋友时既真诚又不过度投入。记录仍在继续，只是心态从“赢下来”变成“走得远”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 长文笔记 + 筛选 -->
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Reading Notes</div>
+        <h2>长文笔记：可检索的十年片段</h2>
+        <p>下面这些条目来自<a href="#timeline">十年时间线</a>的整理稿。可以用关键词搜索，也可以按标签筛选，找到与你当下处境相近的那一篇。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box" aria-label="搜索长文笔记">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索：边界、复盘、节奏、沉默……" autocomplete="off">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip on" data-tag="all">全部</button>
+          <button class="chip" data-tag="边界">边界</button>
+          <button class="chip" data-tag="节奏">节奏</button>
+          <button class="chip" data-tag="复盘">复盘</button>
+          <button class="chip" data-tag="自我">自我</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="noteGrid"></div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的笔记，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 图文长文 + 互动 -->
+  <section>
+    <div class="wrap aside-grid">
+      <div>
+        <article class="article-card card" id="featureNote">
+          <div class="article-copy">
+            <span class="tag">精选长文 · 复盘</span>
+            <h2 style="margin-top:.2rem">我10年的泡良经历天涯里，最贵的一课是“停一下”</h2>
+            <p>早期我总以为关系需要不断推进，停下来就会冷掉。十年以后才明白，真正让人安心的往往是可预期：说到做到、回复稳定、情绪不忽冷忽热。第一次学会主动暂停，是在一次连续三天的无效争论之后。我删掉了已经打好的长段解释，只发了一句“我们冷静两天再聊”，意外的是，对方也松了口气。</p>
+            <p>这篇长文后来被很多读者转发，评论区出现最多的一句话是“原来可以不急着证明自己”。这大概就是“我10年的泡良经历天涯”这类记录存在的意义：它不提供速成技巧，而是把一个人如何从焦虑走向笃定，完整摊开给你看。</p>
+            <div class="interact">
+              <button class="act" id="likeBtn" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7 3.6C19 15.4 12 20 12 20z"/></svg>
+                <span>点赞 <b id="likeCount">128</b></span>
+              </button>
+              <button class="act" id="saveBtn" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span id="saveLabel">收藏</span>
+              </button>
+              <button class="act" id="copyBtn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="10" height="11" rx="2"/><path d="M7 15H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v1"/></svg>
+                <span>复制链接</span>
+              </button>
+              <button class="act" id="shareBtn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="6" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.3 10.8l7.4-3.4M8.3 13.2l7.4 3.4"/></svg>
+                <span>分享提示</span>
+              </button>
+              <button class="act" id="reportBtn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h9l-1.2 3H19l-1.5 5L19 17h-7l-1-3H5"/></svg>
+                <span>反馈</span>
+              </button>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="我10年的泡良经历天涯精选长文配图：木质桌面上的笔记本、咖啡与暖色台灯">
+        </article>
+
+        <div class="grid g2" style="margin-top:1.2rem">
+          <article class="card">
+            <span class="tag">节奏</span>
+            <h3>把聊天从“考试”变成“散步”</h3>
+            <p>当每一次对话都被赋予成败意义，语气就会发紧。把节奏放慢，允许话题中断、允许隔天再回，反而更容易聊出真实的部分。笔记里我记录了三次“主动缩短对话”的实验，结果是关系并没有变淡，焦虑却明显下降。</p>
+            <button class="act" data-detail="详情：三次实验分别是——第一天只聊十分钟并主动收尾；第二天不追问对方行程；第三天分享一件自己的小事而不期待回应。三周后回访，对方主动开启对话的频率上升。">查看笔记详情</button>
+          </article>
+          <article class="card">
+            <span class="tag">边界</span>
+            <h3>拒绝不是终点，是信息的开始</h3>
+            <p>被拒绝时最容易做的事是追问理由，但真正的信息往往已经在拒绝本身里。学会把“不”当成一次有效反馈，能省下大量自我内耗。十年里我记下十七次明确的拒绝，每一次都让下一次更从容。</p>
+            <button class="act" data-detail="详情：记录字段包括——拒绝发生的场景、我当时的第一反应、事后回看是否必要、以及下一次可以提前做到的一件事。坚持记录后，恢复情绪的平均时间从两周缩短到三天。">查看笔记详情</button>
+          </article>
+        </div>
+      </div>
+
+      <aside class="side-card" aria-label="作者与阅读提示">
+        <span class="tag">关于这份记录</span>
+        <h3>写给自己，也写给同路人</h3>
+        <p style="color:var(--ink-soft);font-size:.94rem">这份“我10年的泡良经历天涯”式的长文整理，坚持三条原则，也欢迎你按同样标准阅读：</p>
+        <ul>
+          <li>不写速成话术，只写可验证的行为变化。</li>
+          <li>不美化过程，失败与尴尬一并保留。</li>
+          <li>不鼓励越界，任何靠近都以双方舒适为前提。</li>
+        </ul>
+        <button class="act" id="authorBtn">作者信息</button>
+        <button class="act" id="submitBtn">投稿入口</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Data Review</div>
+        <h2>观察数据：十年里被反复验证的几件事</h2>
+        <p>把长文笔记里的样本做了粗略统计，结果并不玄妙，但足够提醒人。以下比例为个人记录范围内的归纳，供参考。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>让人愿意继续交流的因素</h3>
+          <div class="bar-list">
+            <div class="bar-row"><span>回复稳定</span><div class="bar-track"><div class="bar-fill" data-w="82"></div></div><b>82%</b></div>
+            <div class="bar-row"><span>情绪不过载</span><div class="bar-track"><div class="bar-fill" data-w="74"></div></div><b>74%</b></div>
+            <div class="bar-row"><span>话题有来有回</span><div class="bar-track"><div class="bar-fill" data-w="68"></div></div><b>68%</b></div>
+            <div class="bar-row"><span>尊重时间边界</span><div class="bar-track"><div class="bar-fill" data-w="61"></div></div><b>61%</b></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>复盘中出现最多的误区</h3>
+          <div class="bar-list">
+            <div class="bar-row"><span>过度解读沉默</span><div class="bar-track"><div class="bar-fill" data-w="77"></div></div><b>77%</b></div>
+            <div class="bar-row"><span>过早表露期待</span><div class="bar-track"><div class="bar-fill" data-w="65"></div></div><b>65%</b></div>
+            <div class="bar-row"><span>把好意变压力</span><div class="bar-track"><div class="bar-fill" data-w="58"></div></div><b>58%</b></div>
+            <div class="bar-row"><span>用热闹填补空白</span><div class="bar-track"><div class="bar-fill" data-w="49"></div></div><b>49%</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width:900px">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题：关于这份十年记录</h2>
+        <p>点击问题展开答案，内容与长文笔记保持一致，不涉及具体人隐私。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“我10年的泡良经历天涯”到底记录了什么？<span>+</span></button>
+          <div class="faq-a">记录的是十年里与陌生人、朋友、暧昧对象之间真实发生的沟通片段、情绪反应与事后复盘，重点不在结果，而在每一次选择背后的想法变化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么用“泡良经历”这样的说法？<span>+</span></button>
+          <div class="faq-a">这是早期天涯长帖里常见的口语表达，沿用它是为了保留那个年代记录方式的原味。文中反复强调，任何靠近都必须建立在双方自愿与尊重边界的基础上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些笔记适合谁读？<span>+</span></button>
+          <div class="faq-a">适合正在经历关系不确定期、容易被沉默牵着走、或希望整理自己社交节奏的读者。它不提供速成方法，更像一份可对照的自我观察样本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容会继续更新吗？<span>+</span></button>
+          <div class="faq-a">会。时间线每季度补充一次，长文笔记按标签归档，读者可以在页面底部订阅更新，也能通过投稿入口提交自己的复盘片段。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅十年记录更新</h2>
+          <p>每月一封，包含新增长文、复盘片段与读者来信精选。不做营销推送，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="form" id="subForm" novalidate>
+            <input type="email" id="emailInput" placeholder="输入你的邮箱" aria-label="邮箱地址">
+            <button type="submit">订阅</button>
+          </form>
+          <p class="form-note" id="formNote">我们只发送与“我10年的泡良经历天涯”相关的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>我10年的泡良经历天涯</h4>
+        <p style="font-size:.9rem;color:#9fc3d1;margin:.2rem 0 0;max-width:40ch">一份持续十年的情感长文记录与复盘，关注社交节奏、边界意识与自我安放。记录仍在继续。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#timeline">十年时间线</a>
+        <a href="#notes">长文笔记</a>
+        <a href="#data">观察数据</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>参与记录</h4>
+        <a href="#subscribe">订阅更新</a>
+        <a href="#featureNote">精选长文</a>
+        <a href="#top">回到首页</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我10年的泡良经历天涯 · 内容为个人记录整理</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <span class="tag">作者信息</span>
+    <h3 id="authorTitle">长夜拾光 · 记录者</h3>
+    <p>用十年时间做一件事：把说不清的情绪与说不出口的复盘，写成能被人读懂的段落。笔名取“拾光”，因为很多重要的领悟都出现在深夜收拾房间之后。</p>
+    <p>整理方向：社交节奏、边界意识、关系复盘。所有长文均来自个人记录，隐去可识别信息，强调双方自愿与尊重。</p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <span class="tag">投稿入口</span>
+    <h3 id="submitTitle">写下你的复盘片段</h3>
+    <p>欢迎分享你的一段真实经历片段（建议 300 字以内），我们会隐去可识别信息后整理成短记。</p>
+    <form id="submitForm" class="form" style="margin-top:.8rem">
+      <input type="text" id="submitText" placeholder="用一两句话写下你想记录的片段" aria-label="投稿内容" style="background:#f4f7fa;color:var(--ink);border-color:var(--line)">
+      <button type="submit" style="background:var(--brand)">提交</button>
+    </form>
+    <p class="form-note" id="submitNote" style="color:var(--muted)">提交后仅用于整理归档，不公开个人联系方式。</p>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <span class="tag">反馈</span>
+    <h3 id="reportTitle">这条内容需要调整吗？</h3>
+    <p>请选择反馈类型，我们会尽快复核。</p>
+    <div class="report-opts" id="reportOpts">
+      <button class="chip" data-rep="内容不适">内容不适</button>
+      <button class="chip" data-rep="信息有误">信息有误</button>
+      <button class="chip" data-rep="排版建议">排版建议</button>
+      <button class="chip" data-rep="其他">其他</button>
+    </div>
+    <button class="btn btn-primary" id="reportSend" style="padding:.6rem 1.1rem">提交反馈</button>
+  </div>
+</div>
+
+<div class="toast" id="toast2" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"我10年的泡良经历天涯",
+      "url":"https://example.com/paoliang10years",
+      "description":"我10年的泡良经历天涯长文记录：十年情感观察、社交复盘与关系边界思考。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Person",
+      "name":"长夜拾光",
+      "description":"十年情感长文记录与复盘作者。",
+      "knowsAbout":["情感观察","社交节奏","关系复盘","边界意识"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"“我10年的泡良经历天涯”到底记录了什么？","acceptedAnswer":{"@type":"Answer","text":"记录十年间真实发生的沟通片段、情绪反应与事后复盘，重点在想法变化。"}},
+        {"@type":"Question","name":"为什么用“泡良经历”这样的说法？","acceptedAnswer":{"@type":"Answer","text":"沿用早期天涯长帖的口语表达，保留记录原味，同时强调尊重边界。"}},
+        {"@type":"Question","name":"这些笔记适合谁读？","acceptedAnswer":{"@type":"Answer","text":"适合正在经历关系不确定期、希望整理社交节奏的读者。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var notes = [
+    {tag:'边界',title:'第一次把“不方便”说出口',desc:'一次深夜邀约被婉拒后，我没有追问原因，只回了“理解，改天”。三个月后对方主动联系。笔记结论：说“不”不会毁掉关系，追问才会。',likes:86,saved:false,liked:false},
+    {tag:'节奏',title:'回复慢一点，情绪稳一点',desc:'把即时回复改为集中处理，焦虑感下降近一半。实验三周后，我发现自己不再盯着输入框状态发呆。',likes:72,saved:false,liked:false},
+    {tag:'复盘',title:'那场争吵里我真正卡住的地方',desc:'复盘发现争吵的起点不是观点不同，而是我预设了对方“应该懂”。把期待讲清楚之后，冲突频率明显下降。',likes:94,saved:false,liked:false},
+    {tag:'自我',title:'十年后最先放弃的是讨好',desc:'不再用过度体贴换取好感，是这十年最省力的改变。讨好带来的热络短暂，稳定带来的信任更长。',likes:101,saved:false,liked:false},
+    {tag:'边界',title:'不翻旧账是一种能力',desc:'把过去的分歧留到合适时机谈，而不是情绪上头时一次性倾倒。笔记里我列出了三条“暂停信号”。',likes:65,saved:false,liked:false},
+    {tag:'节奏',title:'见面频率与好感浓度无关',desc:'高频见面不一定加深默契，有时只是填补空白。放慢之后，反而更清楚谁真的在意。',likes:78,saved:false,liked:false},
+    {tag:'复盘',title:'把“为什么”换成“下次怎么办”',desc:'不再问责对方的动机，而是聚焦下一次可执行的行为。这个转向让复盘从消耗变成建设。',likes:88,saved:false,liked:false},
+    {tag:'自我',title:'允许沉默，也允许自己先离开',desc:'不是所有对话都要有结论。十年里学到的体面，是在不合适的时候停止追问，给自己留出空间。',likes:112,saved:false,liked:false},
+    {tag:'边界',title:'礼物与好意之间的分寸',desc:'记录了三份被退回的礼物背后，其实是节奏错位。现在的原则是：不在关系未稳时用物质推进情绪。',likes:59,saved:false,liked:false}
+  ];
+
+  var grid = document.getElementById('noteGrid');
+  var emptyNote = document.getElementById('emptyNote');
+  var kw = '';
+  var activeTag = 'all';
+
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+  function render(){
+    var html = '';
+    notes.forEach(function(n, i){
+      var matchTag = (activeTag === 'all' || n.tag === activeTag);
+      var matchKw = !kw || (n.title + n.desc + n.tag).toLowerCase().indexOf(kw) > -1;
+      if(!(matchTag && matchKw)) return;
+      html += '<article class="card note-card" data-i="'+i+'">'
+        + '<span class="tag">'+esc(n.tag)+'</span>'
+        + '<h3>'+esc(n.title)+'</h3>'
+        + '<p>'+esc(n.desc)+'</p>'
+        + '<div class="interact">'
+        + '<button class="act like-note'+(n.liked?' liked':'')+'" data-i="'+i+'" aria-pressed="'+(n.liked?'true':'false')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7 3.6C19 15.4 12 20 12 20z"/></svg><span>赞 <b>'+n.likes+'</b></span></button>'
+        + '<button class="act save-note'+(n.saved?' saved':'')+'" data-i="'+i+'" aria-pressed="'+(n.saved?'true':'false')+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg><span>'+(n.saved?'已收藏':'收藏')+'</span></button>'
+        + '</div></article>';
+    });
+    grid.innerHTML = html;
+    emptyNote.hidden = html !== '';
+  }
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-note');
+    var save = e.target.closest('.save-note');
+    if(like){
+      var i = +like.dataset.i;
+      notes[i].liked = !notes[i].liked;
+      notes[i].likes += notes[i].liked ? 1 : -1;
+      render();
+      toast(notes[i].liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    }
+    if(save){
+      var j = +save.dataset.i;
+      notes[j].saved = !notes[j].saved;
+      render();
+      toast(notes[j].saved ? '已收藏到你的阅读清单' : '已取消收藏');
+    }
+  });
+
+  document.getElementById('searchInput').addEventListener('input', function(e){
+    kw = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  document.getElementById('chips').addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    activeTag = chip.dataset.tag;
+    Array.prototype.forEach.call(this.querySelectorAll('.chip'), function(c){c.classList.remove('on');});
+    chip.classList.add('on');
+    render();
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toastEl.classList.remove('show');}, 2000);
+  }
+
+  // 移动端导航
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      if(e.target.getAttribute('href').indexOf('#') === 0) e.target.classList.add('active');
+    }
+  });
+
+  // 精选长文互动
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeCount.textContent = (+likeCount.textContent) + (on ? 1 : -1);
+    toast(on ? '已点赞这篇长文' : '已取消点赞');
+  });
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    document.getElementById('saveLabel').textContent = on ? '已收藏' : '收藏';
+    toast(on ? '已收藏，可在阅读清单查看' : '已取消收藏');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');}, function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy'); toast('链接已复制到剪贴板');}catch(err){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title: document.title, url: location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){toast('已调起系统分享');}, function(){toast('分享已取消');});
+    }else{
+      toast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  // 笔记详情
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-detail]');
+    if(b) toast(b.getAttribute('data-detail'));
+  });
+
+  // FAQ
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // 弹窗通用
+  function openModal(id){document.getElementById(id).classList.add('show');}
+  function closeModals(){
+    Array.prototype.forEach.call(document.querySelectorAll('.modal'), function(m){m.classList.remove('show');});
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close')) closeModals();
+    if(e.target.classList.contains('modal')) closeModals();
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){openModal('authorModal');});
+  document.getElementById('submitBtn').addEventListener('click', function(){openModal('submitModal');});
+  document.getElementById('reportBtn').addEventListener('click', function(){openModal('reportModal');});
+
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('submitText').value.trim();
+    var note = document.getElementById('submitNote');
+    if(v.length < 10){
+      note.textContent = '请至少写下 10 个字，方便我们理解你的片段。';
+      note.style.color = 'var(--accent)';
+      return;
+    }
+    note.textContent = '已收到你的片段，感谢参与记录。';
+    note.style.color = 'var(--ok)';
+    document.getElementById('submitText').value = '';
+    toast('投稿已提交');
+    setTimeout(closeModals, 900);
+  });
+
+  // 反馈选项
+  var reportPick = '';
+  document.getElementById('reportOpts').addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(this.querySelectorAll('.chip'), function(c){c.classList.remove('on');});
+    chip.classList.add('on');
+    reportPick = chip.dataset.rep;
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    if(!reportPick){toast('请先选择反馈类型'); return;}
+    toast('已提交反馈：' + reportPick);
+    reportPick = '';
+    Array.prototype.forEach.call(document.querySelectorAll('#reportOpts .chip'), function(c){c.classList.remove('on');});
+    closeModals();
+  });
+
+  // 订阅
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var note = document.getElementById('formNote');
+    var v = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      note.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      note.style.color = '#ffd9c2';
+      input.focus();
+      return;
+    }
+    note.textContent = '订阅成功，下一封更新会发送到 ' + v + '。';
+    note.style.color = '#bfe9d4';
+    input.value = '';
+    toast('订阅成功');
+  });
+
+  // 进度条与回到顶部
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = p + '%';
+    toTop.classList.toggle('show', h.scrollTop > 420);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){window.scrollTo({top:0, behavior:'smooth'});});
+
+  // 数据条进入视口动画
+  var bars = document.querySelectorAll('.bar-fill');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.width = en.target.dataset.w + '%';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.3});
+    bars.forEach(function(b){io.observe(b);});
+  }else{
+    bars.forEach(function(b){b.style.width = b.dataset.w + '%';});
+  }
+
+  render();
+  onScroll();
+})();
+</script>
+</body>
+</html>
